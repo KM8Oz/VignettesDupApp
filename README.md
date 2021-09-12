@@ -1,4 +1,4 @@
-<img src="https://kmoz.dev/wp-content/uploads/2021/08/result.png" width="100%" />
+<img src="https://kmoz.dev/wp-content/uploads/2021/08/result.png" width="250px" />
 
 
 ## Maintainers
