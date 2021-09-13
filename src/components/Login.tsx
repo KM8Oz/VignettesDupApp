@@ -1,6 +1,6 @@
 import * as React from "react"
 import { useState } from "react";
-import { useHistory } from 'react-router-dom';
+import { useRouteMatch, useHistory } from 'react-router-dom';
 interface _COLORS {
     NORMAL: string[];
     ERROR: string[];
@@ -13,12 +13,13 @@ function Login(props: any) {
      const [userName, setUserName] = useState("");
      const [userPass, setUserPass] = useState("");
      const LoginAction = ()=>{
+        //  const { path } = useRouteMatch();
          let Index = TEST.findIndex(e=>e.name = userName);
          console.log("test:", userName, userPass, Index);
           if(Index !== -1 && TEST[Index].pass === userPass){
-              console.log("##### success ######");
+              console.log("##### success:", history.location);
               setColor(COLORS.NORMAL);
-            //   history.push("Home");
+              history.push("Home");
           } else {
               setColor(COLORS.ERROR)};
      }
