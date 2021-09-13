@@ -4,7 +4,7 @@
 ## Maintainers
 
 - [@kmoz000](https://github.com/KM8Oz)
-- [@baddimohamed](https://github.com/baddimohamed)
+- [@baddimohamed](https://github.com/baddimohamed) haza9
 
 ## License
 
