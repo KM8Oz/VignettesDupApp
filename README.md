@@ -8,4 +8,4 @@
 
 ## License
 
-MIT © [DUP Inc](https://kmoz.dev)
+© [DUP Inc](https://kmoz.dev)
